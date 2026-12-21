@@ -4,6 +4,14 @@
 
 ---
 
+## [12.0.2] 2026-12-20
+
+### Changed
+
+- Updated Sandbox
+
+---
+
 ## [12.0.1] 2026-08-26
 
 This version bumps some of architect's sub-dependencies:
